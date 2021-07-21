@@ -9,8 +9,17 @@ For example, we have api-overview, api-quickstart, and logging, which are api/de
 * Product Type
   * Template Type
 
-In application, like this:
+In practice, for the existing templates:
+
 * API Documentation
   * api-overview
-  * 
-* UI Documentation
+  * api-quickstart
+  * api-reference
+  * logging
+* UI Documentation/Basic? These are the templates from diataxis
+  * explanation
+  * how-to
+  * reference
+  * tutorial
+* Physical Product Documentation
+  * Templates TBD
