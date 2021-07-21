@@ -23,3 +23,10 @@ In practice, for the existing templates:
   * tutorial
 * Physical Product Documentation
   * Templates TBD
+* Documentation Guidelines
+  * style-guides
+
+Currently uncategorized templates, pending discussion with @cameron:
+* base https://github.com/thegooddocsproject/templates/tree/dev/base
+* incubator https://github.com/thegooddocsproject/templates/tree/dev/incubator
+* ia-guide https://github.com/thegooddocsproject/templates/tree/dev/incubator
